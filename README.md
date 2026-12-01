@@ -1,4 +1,3 @@
-# 🚀 Dotfiles
 
 My personal development environment powered by **Homebrew**, **Oh My Zsh**, **Powerlevel10k**, and modern CLI tools.
 
@@ -49,13 +48,6 @@ The goal of this repository is to make a fresh Linux or macOS machine ready for 
 ---
 
 ## 🚀 Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/<username>/dotfiles.git
-cd dotfiles
-```
 
 Run the bootstrap script
 
